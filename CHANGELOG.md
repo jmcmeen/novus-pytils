@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+### Changed
+
+- The workflows use the Node 24 majors of their actions (checkout v7, setup-uv v7,
+  upload-artifact v7, download-artifact v8), as GitHub retires Node 20 on its runners (#8).
+
 ## [0.1.0] - 2026-10-17
 
 Versions before 0.1.0 predate this file.
