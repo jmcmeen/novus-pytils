@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-11-30
+
 ### Changed
 
 - The workflows use the Node 24 majors of their actions (checkout v7, setup-uv v7,
